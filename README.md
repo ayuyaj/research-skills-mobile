@@ -22,6 +22,14 @@ If your version of the Android app doesn't show the Skills section, open [claude
 
 ## Starter set for school projects
 
+**[⬇ Download all starter skills in one file](dist/starter-pack.zip)** (`starter-pack.zip`)
+
+The Claude app adds one skill per `.zip`, so this pack holds a separate `.zip` for each starter skill:
+
+1. Download `starter-pack.zip`, then open it in your phone's **Files** app (e.g. Files by Google) and tap **Extract**.
+2. Open the extracted `starter-pack` folder. Inside are 12 `.zip` files. **Don't extract these.**
+3. In Claude, go to **Settings → Capabilities → Skills → Upload skill** and upload them one at a time.
+
 | Skill | What it does | Download | License | Based on |
 |---|---|---|---|---|
 | [Hypothesis Generation](skills/archora-hypothesis/SKILL.md) | Generates 4–6 falsifiable, testable research hypotheses from the student's own notes, documents or research content, each rated by how well the material supports it. | [⬇ zip](dist/archora-hypothesis.zip) | MIT | [Archora: Hypothesis](https://github.com/richard-kim-79/archora-skills/tree/HEAD/skills/hypothesis) |
