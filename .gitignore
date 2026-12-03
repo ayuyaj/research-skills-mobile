@@ -1,0 +1,39 @@
+# Keep the published repo minimal: only the skill files a student imports
+# into the Claude app on Android, plus README/LICENSE.
+
+# Project brief and maintainer-only notes
+seed
+CLAUDE.md
+CLAUDE.local.md
+
+# Local clone of the upstream index and of every source skill repo
+_upstream/
+_sources/
+
+# Scratch and intermediate conversion work
+_work/
+tmp/
+*.tmp
+*.bak
+
+# Claude Code / other agent local settings
+.claude/
+.codex/
+.gemini/
+
+# Editor and IDE folders
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Node leftovers from upstream tooling (students don't need them)
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
